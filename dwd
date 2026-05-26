@@ -1,0 +1,5 @@
+cd desktop
+npx create-expo-app react-app --template
+cd react-app
+npx expo install react-native-web react-dom @expo/metro-runtime
+npx expo start
